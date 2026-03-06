@@ -1,0 +1,472 @@
+/* ── App Layout ───────────────────────────────────────────────────────────── */
+.pt-app {
+  min-height: 100vh;
+  background: #f8f9fc;
+  font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────── */
+.pt-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.pt-header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pt-header-title {
+  font-weight: 800;
+  font-size: 17px;
+  color: #111;
+}
+
+/* ── Body ────────────────────────────────────────────────────────────────── */
+.pt-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────────────────── */
+.pt-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  padding: 16px 12px;
+  overflow-y: auto;
+}
+
+.pt-sidebar-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #9ca3af;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+
+/* ── Main Content ────────────────────────────────────────────────────────── */
+.pt-main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+/* ── Filter Bar ──────────────────────────────────────────────────────────── */
+.pt-filter-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.pt-filter-label {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.pt-filter-btn {
+  padding: 4px 14px;
+  border-radius: 99px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1.5px solid;
+  transition: all 0.15s;
+  background: #fff;
+}
+
+/* ── Badge ───────────────────────────────────────────────────────────────── */
+.pt-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* ── Patient Card ────────────────────────────────────────────────────────── */
+.pt-patient-card {
+  cursor: pointer;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 2px solid;
+  margin-bottom: 10px;
+  transition: all 0.18s;
+}
+
+.pt-patient-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.pt-patient-card-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.pt-patient-card-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: #111;
+}
+
+.pt-patient-card-meta {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.pt-patient-card-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+/* ── Visit Detail Modal ──────────────────────────────────────────────────── */
+.pt-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.44);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pt-modal {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 28px 24px;
+  max-width: 520px;
+  width: 95vw;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.19);
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.pt-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.pt-modal-dept {
+  font-size: 20px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 4px;
+}
+
+.pt-modal-meta {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.pt-modal-close {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #9ca3af;
+}
+
+.pt-modal-badges {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.pt-modal-section {
+  margin-bottom: 12px;
+}
+
+.pt-modal-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #9ca3af;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+  letter-spacing: 0.07em;
+}
+
+.pt-modal-text {
+  font-size: 14px;
+  color: #111;
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.pt-modal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.pt-modal-tag {
+  background: #f3f4f6;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  color: #374151;
+}
+
+.pt-modal-med-tag {
+  background: #ecfdf5;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.pt-modal-notes {
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.6;
+  background: #fffbeb;
+  border-radius: 8px;
+  padding: 8px 12px;
+  border: 1px solid #fde68a;
+}
+
+.pt-modal-followup {
+  background: #eff6ff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #1d4ed8;
+}
+
+/* ── Timeline Node ───────────────────────────────────────────────────────── */
+.pt-node {
+  display: flex;
+  gap: 0;
+}
+
+.pt-node-axis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 44px;
+  flex-shrink: 0;
+}
+
+.pt-node-line {
+  width: 2px;
+  flex: 1;
+  min-height: 40px;
+  background: linear-gradient(to bottom, #d1d5db, #e5e7eb);
+  margin-top: 4px;
+}
+
+.pt-node-card {
+  flex: 1;
+  margin-left: 10px;
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 12px 14px;
+  transition: all 0.18s;
+}
+
+.pt-node-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.pt-node-card-dept {
+  font-weight: 700;
+  font-size: 14px;
+  color: #111;
+  margin-bottom: 2px;
+}
+
+.pt-node-card-meta {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.pt-node-card-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.pt-node-card-diagnosis {
+  margin-top: 8px;
+  padding: 6px 10px;
+  background: #f9fafb;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.pt-node-card-procs {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.pt-node-card-proc-tag {
+  background: #f3f4f6;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.pt-node-card-hint {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: right;
+}
+
+/* ── Patient Timeline Header ─────────────────────────────────────────────── */
+.pt-patient-header {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border-radius: 16px;
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  color: #fff;
+}
+
+.pt-patient-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pt-patient-header-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.pt-patient-header-name {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.pt-patient-header-meta {
+  opacity: 0.85;
+  font-size: 13px;
+}
+
+.pt-patient-header-stats {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pt-patient-header-stat {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.pt-patient-header-critical-stat {
+  background: rgba(239, 68, 68, 0.3);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.pt-patient-header-allergy {
+  margin-top: 10px;
+  background: rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 12px;
+  display: inline-block;
+}
+
+/* ── JSON Viewer ─────────────────────────────────────────────────────────── */
+.pt-json-section {
+  margin-bottom: 20px;
+}
+
+.pt-json-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 8px;
+}
+
+.pt-json-viewer {
+  background: #0f172a;
+  color: #7dd3fc;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 11px;
+  overflow-x: auto;
+  max-height: 320px;
+  overflow-y: auto;
+  line-height: 1.5;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* ── JSON Toggle Button ──────────────────────────────────────────────────── */
+.pt-json-btn {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pt-json-btn-active {
+  background: #0f172a;
+  color: #7dd3fc;
+}
+
+.pt-json-btn-inactive {
+  background: #f1f5f9;
+  color: #374151;
+}
